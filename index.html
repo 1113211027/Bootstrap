@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 範例：手風琴與表格</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 額外自訂樣式，讓版面更好看一點 */
+        body {
+            background-color: #f8f9fa;
+        }
+        .demo-section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container py-5">
+        <h1 class="text-center mb-5">Bootstrap 5 元件展示</h1>
+
+        <div class="demo-section">
+            <h2 class="mb-3 border-bottom pb-2">1. 手風琴面板 (Accordion)</h2>
+            <div class="accordion" id="accordionExample">
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            項目 #1：常見問題
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>這是第一個項目的內容。</strong> 預設情況下它是展開的。你可以在這裡放入任何 HTML 內容，例如文字、圖片或其他樣式。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            項目 #2：產品規格
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            這是第二個項目的內容。點擊標題可以收合或展開此區域。Bootstrap 的手風琴效果主要依賴 <code>data-bs-toggle</code> 和 ID 的對應。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            項目 #3：聯絡資訊
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            這是第三個項目的內容。透過設定 parent ID，確保一次只會有一個面板被打開（如果不想要這個功能，可以移除 parent 屬性）。
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2 class="mb-3 border-bottom pb-2">2. 表格 (滑鼠移過變色)</h2>
+            <p class="text-muted">請將滑鼠游標移動到下方的表格行上方查看效果。</p>
+            
+            <div class="table-responsive">
+                <table class="table table-hover table-bordered">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">姓名</th>
+                            <th scope="col">部門</th>
+                            <th scope="col">職稱</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>王大明</td>
+                            <td>研發部</td>
+                            <td>資深工程師</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>李小華</td>
+                            <td>行銷部</td>
+                            <td>行銷經理</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td>張志銘</td>
+                            <td>人事部</td>
+                            <td>人資專員</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">4</th>
+                            <td>陳美麗</td>
+                            <td>財務部</td>
+                            <td>會計</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
